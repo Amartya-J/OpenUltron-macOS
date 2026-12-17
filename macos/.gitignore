@@ -1,0 +1,16 @@
+node_modules/
+.build/
+*.app/
+*.onnx
+*.bin
+*.npy
+*.aiff
+*.wav
+*.m4a
+*.pcm
+*.log
+*.zip
+*.dmg
+owner.json
+.env*
+.DS_Store
